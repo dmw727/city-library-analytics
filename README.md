@@ -67,13 +67,7 @@ erDiagram
 | `05_status_summary.sql` | How many copies are available, borrowed, lost, or under repair? | Status |
 | `06_quality_checks.sql` | Are there open loans on non-serviceable copies or future checkouts? | Exception |
 
-## Decisions and Limits
 
-Investigate the nine historical discrepancies before changing records. Do not infer availability from a missing open loan alone. In the demonstration, an available copy must be serviceable and have no recorded open loan. An open loan on a non-serviceable copy is labeled for review.
-
-Dates are date-only, not timestamp/timezone measurements. A loan due on the reporting date is not overdue until the next day. The overdue report uses the fixed snapshot date; it is not a general historical reconstruction. A unique open-loan index prevents simultaneous open loans but does not reject overlaps between closed historical loans. Physical condition can change during a loan; the view flags the conflict rather than silently treating the copy as available.
-
-Fees, payments, reservations, staff roles, and production access control are outside this focused iteration. No claim is made about financial savings, real borrower behavior, or missing inventory.
 
 ## Provenance and Assistance
 
