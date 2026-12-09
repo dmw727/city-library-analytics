@@ -1,4 +1,4 @@
--- Entirely synthetic demonstration data; not migrated or corrected coursework.
+-- Sample data
 INSERT INTO genres VALUES (1,'Fiction'),(2,'Science'),(3,'History');
 INSERT INTO authors VALUES (1,'Avery Example'),(2,'Jordan Sample'),(3,'Morgan Demo');
 INSERT INTO books VALUES
