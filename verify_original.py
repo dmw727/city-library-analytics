@@ -1,4 +1,4 @@
-"""Recompute the original coursework finding from a minimal non-contact extract."""
+"""Reeval of original coursework finding from a minimal non-contact extract."""
 import json
 from pathlib import Path
 import sqlite3
