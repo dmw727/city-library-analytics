@@ -1,4 +1,3 @@
-"""Build and verify the demonstration with Python's standard library only."""
 from pathlib import Path
 import sqlite3
 
